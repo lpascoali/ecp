@@ -129,3 +129,7 @@ Combined with flags to control behavior within the matched subset:
   source).
 - **Reset** — remove all `<prefix>`-matching keys from `<target>` and
   re-populate from `<source>`. A clean slate for a single group.
+
+## License
+
+[MIT](LICENSE) © Lucas Furlanetto Pascoali
