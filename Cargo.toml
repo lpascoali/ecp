@@ -1,0 +1,10 @@
+[package]
+name = "env_cp"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "ecp"
+path = "src/main.rs"
+
+[dependencies]
