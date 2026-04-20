@@ -5,9 +5,15 @@ edition = "2024"
 description = "Merge new environment variables from a template into an existing .env without clobbering your filled-in values."
 license = "MIT"
 readme = "README.md"
+repository = "https://github.com/lpascoali/ecp"
 
 [[bin]]
 name = "ecp"
 path = "src/main.rs"
 
 [dependencies]
+
+# The profile that 'dist' will build with
+[profile.dist]
+inherits = "release"
+lto = "thin"
